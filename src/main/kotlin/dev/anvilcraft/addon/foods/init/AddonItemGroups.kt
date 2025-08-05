@@ -1,6 +1,6 @@
-package dev.anvilcraft.addon.template.init
+package dev.anvilcraft.addon.foods.init
 
-import dev.anvilcraft.addon.template.AnvilCraftAddonTemplate
+import dev.anvilcraft.addon.foods.AnvilCraftFoods
 import dev.dubhe.anvilcraft.init.ModItemGroups
 import net.minecraft.core.registries.Registries
 import net.minecraft.world.item.CreativeModeTab
@@ -14,7 +14,7 @@ class AddonItemGroups {
     companion object {
         val DEFERRED_REGISTER: DeferredRegister<CreativeModeTab?> = DeferredRegister.create<CreativeModeTab>(
             Registries.CREATIVE_MODE_TAB,
-            AnvilCraftAddonTemplate.MOD_ID
+            AnvilCraftFoods.MOD_ID
         )
 
         val ADDON_ITEMS: DeferredHolder<CreativeModeTab?, CreativeModeTab?> =
@@ -25,10 +25,10 @@ class AddonItemGroups {
                         .icon { AddonItems.EXAMPLE_ITEM.asStack() }
                         .displayItems { _: ItemDisplayParameters, _: CreativeModeTab.Output -> }
                         .title(
-                            AnvilCraftAddonTemplate.REGISTRATE.addLang(
+                            AnvilCraftFoods.REGISTRATE.addLang(
                                 "itemGroup",
-                                AnvilCraftAddonTemplate.of("addon_items"),
-                                "AnvilCraft: Addon Template"
+                                AnvilCraftFoods.of("addon_items"),
+                                "AnvilCraft: Foods"
                             )
                         )
                         .withTabsBefore(ModItemGroups.ANVILCRAFT_BUILD_BLOCK.id)

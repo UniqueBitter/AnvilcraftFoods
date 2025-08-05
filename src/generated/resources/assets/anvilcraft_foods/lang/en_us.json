@@ -1,0 +1,14 @@
+{
+  "block.anvilcraft_foods.example_block": "Example Block",
+  "item.anvilcraft_foods.example_item": "Example Item",
+  "itemGroup.anvilcraft_foods.addon_items": "AnvilCraft: Foods",
+  "text.autoconfig.anvilcraft_foods.option.items": "Items",
+  "text.autoconfig.anvilcraft_foods.option.items.@Tooltip": "A list of items to log on common setup.",
+  "text.autoconfig.anvilcraft_foods.option.logDirtBlock": "Log Dirt Block",
+  "text.autoconfig.anvilcraft_foods.option.logDirtBlock.@Tooltip": "Whether to log the dirt block on common setup",
+  "text.autoconfig.anvilcraft_foods.option.magicNumber": "Magic Number",
+  "text.autoconfig.anvilcraft_foods.option.magicNumber.@Tooltip": "A magic number",
+  "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction": "Magic Number Introduction",
+  "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction.@Tooltip": "What you want the introduction message to be for the magic number",
+  "text.autoconfig.anvilcraft_foods.title": "Mod Config"
+}

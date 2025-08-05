@@ -1,4 +1,4 @@
-package dev.anvilcraft.addon.template
+package dev.anvilcraft.addon.foods
 
 import me.shedaniel.autoconfig.ConfigData
 import me.shedaniel.autoconfig.annotation.Config
@@ -7,7 +7,7 @@ import me.shedaniel.autoconfig.annotation.ConfigEntry.BoundedDiscrete
 import me.shedaniel.cloth.clothconfig.shadowed.blue.endless.jankson.Comment
 import net.minecraft.world.item.Item
 
-@Config(name = AnvilCraftAddonTemplate.MOD_ID)
+@Config(name = AnvilCraftFoods.MOD_ID)
 class AddonConfig : ConfigData {
     @Comment("Whether to log the dirt block on common setup")
     @ConfigEntry.Gui.Tooltip

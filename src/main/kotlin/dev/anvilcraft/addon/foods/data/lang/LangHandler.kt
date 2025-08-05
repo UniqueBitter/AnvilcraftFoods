@@ -1,4 +1,4 @@
-package dev.anvilcraft.addon.template.data.lang
+package dev.anvilcraft.addon.foods.data.lang
 
 import com.tterrag.registrate.providers.RegistrateLangProvider
 

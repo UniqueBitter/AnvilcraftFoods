@@ -1,11 +1,11 @@
-package dev.anvilcraft.addon.template
+package dev.anvilcraft.addon.foods
 
 import com.mojang.logging.LogUtils
 import com.tterrag.registrate.Registrate
-import dev.anvilcraft.addon.template.data.ModDatagen
-import dev.anvilcraft.addon.template.init.AddonBlocks
-import dev.anvilcraft.addon.template.init.AddonItemGroups
-import dev.anvilcraft.addon.template.init.AddonItems
+import dev.anvilcraft.addon.foods.data.ModDatagen
+import dev.anvilcraft.addon.foods.init.AddonBlocks
+import dev.anvilcraft.addon.foods.init.AddonItemGroups
+import dev.anvilcraft.addon.foods.init.AddonItems
 import me.shedaniel.autoconfig.AutoConfig
 import me.shedaniel.autoconfig.serializer.JanksonConfigSerializer
 import net.minecraft.resources.ResourceLocation
@@ -15,10 +15,10 @@ import net.neoforged.fml.common.Mod
 import org.jetbrains.annotations.NotNull
 import org.slf4j.Logger
 
-@Mod(AnvilCraftAddonTemplate.MOD_ID)
-class AnvilCraftAddonTemplate(modEventBus: IEventBus, modContainer: ModContainer) {
+@Mod(AnvilCraftFoods.MOD_ID)
+class AnvilCraftFoods(modEventBus: IEventBus, modContainer: ModContainer) {
     companion object {
-        const val MOD_ID: String = "anvilcraft_addon_template"
+        const val MOD_ID: String = "anvilcraft_foods"
         val LOGGER: Logger = LogUtils.getLogger()
         val config: AddonConfig = AutoConfig.register(AddonConfig::class.java) { v1, v2 ->
             JanksonConfigSerializer(v1, v2)

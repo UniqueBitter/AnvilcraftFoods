@@ -1,7 +1,7 @@
-package dev.anvilcraft.addon.template.init
+package dev.anvilcraft.addon.foods.init
 
 import com.tterrag.registrate.util.entry.ItemEntry
-import dev.anvilcraft.addon.template.AnvilCraftAddonTemplate.Companion.REGISTRATE
+import dev.anvilcraft.addon.foods.AnvilCraftFoods.Companion.REGISTRATE
 import net.minecraft.world.item.Item
 
 class AddonItems {

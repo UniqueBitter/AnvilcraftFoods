@@ -1,0 +1,14 @@
+{
+  "block.anvilcraft_foods.example_block": "ʞɔoןᗺ ǝןdɯɐxƎ",
+  "item.anvilcraft_foods.example_item": "ɯǝʇI ǝןdɯɐxƎ",
+  "itemGroup.anvilcraft_foods.addon_items": "spooℲ :ʇɟɐɹƆןıʌuⱯ",
+  "text.autoconfig.anvilcraft_foods.option.items": "sɯǝʇI",
+  "text.autoconfig.anvilcraft_foods.option.items.@Tooltip": "˙dnʇǝs uoɯɯoɔ uo boן oʇ sɯǝʇı ɟo ʇsıן Ɐ",
+  "text.autoconfig.anvilcraft_foods.option.logDirtBlock": "ʞɔoןᗺ ʇɹıᗡ boꞀ",
+  "text.autoconfig.anvilcraft_foods.option.logDirtBlock.@Tooltip": "dnʇǝs uoɯɯoɔ uo ʞɔoןq ʇɹıp ǝɥʇ boן oʇ ɹǝɥʇǝɥM",
+  "text.autoconfig.anvilcraft_foods.option.magicNumber": "ɹǝqɯnN ɔıbɐW",
+  "text.autoconfig.anvilcraft_foods.option.magicNumber.@Tooltip": "ɹǝqɯnu ɔıbɐɯ Ɐ",
+  "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction": "uoıʇɔnpoɹʇuI ɹǝqɯnN ɔıbɐW",
+  "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction.@Tooltip": "ɹǝqɯnu ɔıbɐɯ ǝɥʇ ɹoɟ ǝq oʇ ǝbɐssǝɯ uoıʇɔnpoɹʇuı ǝɥʇ ʇuɐʍ noʎ ʇɐɥM",
+  "text.autoconfig.anvilcraft_foods.title": "bıɟuoƆ poW"
+}

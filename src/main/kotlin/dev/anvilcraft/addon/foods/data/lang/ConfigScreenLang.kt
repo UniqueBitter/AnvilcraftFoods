@@ -1,9 +1,9 @@
-package dev.anvilcraft.addon.template.data.lang
+package dev.anvilcraft.addon.foods.data.lang
 
 import com.google.gson.annotations.SerializedName
 import com.tterrag.registrate.providers.RegistrateLangProvider
-import dev.anvilcraft.addon.template.AddonConfig
-import dev.anvilcraft.addon.template.AnvilCraftAddonTemplate
+import dev.anvilcraft.addon.foods.AddonConfig
+import dev.anvilcraft.addon.foods.AnvilCraftFoods
 import dev.dubhe.anvilcraft.util.FormattingUtil
 import me.shedaniel.autoconfig.annotation.ConfigEntry.Gui.CollapsibleObject
 import me.shedaniel.autoconfig.annotation.ConfigEntry.Gui.TransitiveObject
@@ -17,7 +17,7 @@ class ConfigScreenLang {
          * @param provider 提供器
          */
         fun init(provider: RegistrateLangProvider) {
-            provider.add("text.autoconfig.${AnvilCraftAddonTemplate.MOD_ID}.title", "Mod Config")
+            provider.add("text.autoconfig.${AnvilCraftFoods.MOD_ID}.title", "Mod Config")
             readConfigClass(AddonConfig::class.java, provider, null)
         }
 
@@ -40,11 +40,11 @@ class ConfigScreenLang {
                 if (parent != null) {
                     fieldName = "${parent}.${fieldName}"
                 }
-                provider.add("text.autoconfig.${AnvilCraftAddonTemplate.MOD_ID}.option.${fieldName}", name)
+                provider.add("text.autoconfig.${AnvilCraftFoods.MOD_ID}.option.${fieldName}", name)
                 if (field.isAnnotationPresent(Comment::class.java)) {
                     val comment = field.getAnnotation(Comment::class.java)
                     provider.add(
-                        "text.autoconfig.${AnvilCraftAddonTemplate.MOD_ID}.option.${fieldName}.@Tooltip",
+                        "text.autoconfig.${AnvilCraftFoods.MOD_ID}.option.${fieldName}.@Tooltip",
                         comment.value
                     )
                 }
