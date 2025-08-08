@@ -16,13 +16,18 @@ import org.jetbrains.annotations.NotNull
 import org.slf4j.Logger
 
 @Mod(AnvilCraftFoods.MOD_ID)
-class AnvilCraftFoods(modEventBus: IEventBus, modContainer: ModContainer) {
+class AnvilCraftFoods(
+    modEventBus: IEventBus, modContainer: ModContainer
+) {
     companion object {
         const val MOD_ID: String = "anvilcraft_foods"
+
         val LOGGER: Logger = LogUtils.getLogger()
+
         val config: AddonConfig = AutoConfig.register(AddonConfig::class.java) { v1, v2 ->
-            JanksonConfigSerializer(v1, v2)
+            JanksonConfigSerializer(v1, v2)  // 使用Jankson作为JSON序列化器
         }.getConfig()
+
         val REGISTRATE: Registrate = Registrate.create(MOD_ID)
 
         @NotNull
@@ -30,6 +35,7 @@ class AnvilCraftFoods(modEventBus: IEventBus, modContainer: ModContainer) {
             return ResourceLocation.fromNamespaceAndPath(MOD_ID, path)
         }
     }
+
 
     init {
         AddonItemGroups.register(modEventBus)

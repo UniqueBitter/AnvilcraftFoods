@@ -1,14 +1,15 @@
 {
   "block.anvilcraft_foods.example_block": "ʞɔoןᗺ ǝןdɯɐxƎ",
-  "item.anvilcraft_foods.example_item": "ɯǝʇI ǝןdɯɐxƎ",
+  "item.anvilcraft_foods.dumpling": "buıןdɯnᗡ",
+  "item.anvilcraft_foods.tool": "ןoo⟘",
   "itemGroup.anvilcraft_foods.addon_items": "spooℲ :ʇɟɐɹƆןıʌuⱯ",
   "text.autoconfig.anvilcraft_foods.option.items": "sɯǝʇI",
-  "text.autoconfig.anvilcraft_foods.option.items.@Tooltip": "˙dnʇǝs uoɯɯoɔ uo boן oʇ sɯǝʇı ɟo ʇsıן Ɐ",
+  "text.autoconfig.anvilcraft_foods.option.items.@Tooltip": "表列品物的录记中置设用通在要",
   "text.autoconfig.anvilcraft_foods.option.logDirtBlock": "ʞɔoןᗺ ʇɹıᗡ boꞀ",
-  "text.autoconfig.anvilcraft_foods.option.logDirtBlock.@Tooltip": "dnʇǝs uoɯɯoɔ uo ʞɔoןq ʇɹıp ǝɥʇ boן oʇ ɹǝɥʇǝɥM",
+  "text.autoconfig.anvilcraft_foods.option.logDirtBlock.@Tooltip": "息信块方土泥录记中置设用通在否是",
   "text.autoconfig.anvilcraft_foods.option.magicNumber": "ɹǝqɯnN ɔıbɐW",
-  "text.autoconfig.anvilcraft_foods.option.magicNumber.@Tooltip": "ɹǝqɯnu ɔıbɐɯ Ɐ",
+  "text.autoconfig.anvilcraft_foods.option.magicNumber.@Tooltip": "字数法魔个一",
   "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction": "uoıʇɔnpoɹʇuI ɹǝqɯnN ɔıbɐW",
-  "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction.@Tooltip": "ɹǝqɯnu ɔıbɐɯ ǝɥʇ ɹoɟ ǝq oʇ ǝbɐssǝɯ uoıʇɔnpoɹʇuı ǝɥʇ ʇuɐʍ noʎ ʇɐɥM",
+  "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction.@Tooltip": "本文息信绍介的字数法魔",
   "text.autoconfig.anvilcraft_foods.title": "bıɟuoƆ poW"
 }

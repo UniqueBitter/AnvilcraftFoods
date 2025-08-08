@@ -1,14 +1,15 @@
 {
   "block.anvilcraft_foods.example_block": "Example Block",
-  "item.anvilcraft_foods.example_item": "Example Item",
+  "item.anvilcraft_foods.dumpling": "Dumpling",
+  "item.anvilcraft_foods.tool": "Tool",
   "itemGroup.anvilcraft_foods.addon_items": "AnvilCraft: Foods",
   "text.autoconfig.anvilcraft_foods.option.items": "Items",
-  "text.autoconfig.anvilcraft_foods.option.items.@Tooltip": "A list of items to log on common setup.",
+  "text.autoconfig.anvilcraft_foods.option.items.@Tooltip": "要在通用设置中记录的物品列表",
   "text.autoconfig.anvilcraft_foods.option.logDirtBlock": "Log Dirt Block",
-  "text.autoconfig.anvilcraft_foods.option.logDirtBlock.@Tooltip": "Whether to log the dirt block on common setup",
+  "text.autoconfig.anvilcraft_foods.option.logDirtBlock.@Tooltip": "是否在通用设置中记录泥土方块信息",
   "text.autoconfig.anvilcraft_foods.option.magicNumber": "Magic Number",
-  "text.autoconfig.anvilcraft_foods.option.magicNumber.@Tooltip": "A magic number",
+  "text.autoconfig.anvilcraft_foods.option.magicNumber.@Tooltip": "一个魔法数字",
   "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction": "Magic Number Introduction",
-  "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction.@Tooltip": "What you want the introduction message to be for the magic number",
+  "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction.@Tooltip": "魔法数字的介绍信息文本",
   "text.autoconfig.anvilcraft_foods.title": "Mod Config"
 }

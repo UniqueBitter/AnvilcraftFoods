@@ -1,0 +1,15 @@
+{
+  "item.anvilcraft_foods.example_item": "示例物品",
+  "itemGroup.anvilcraft_foods.addon_items": "铁砧工艺 | 食物",
+  "item.anvilcraft_foods.dumpling": "§b水饺",
+  "block.anvilcraft_foods.example_block": "Example Block",
+  "text.autoconfig.anvilcraft_foods.option.items": "Items",
+  "text.autoconfig.anvilcraft_foods.option.items.@Tooltip": "要在通用设置中记录的物品列表",
+  "text.autoconfig.anvilcraft_foods.option.logDirtBlock": "Log Dirt Block",
+  "text.autoconfig.anvilcraft_foods.option.logDirtBlock.@Tooltip": "是否在通用设置中记录泥土方块信息",
+  "text.autoconfig.anvilcraft_foods.option.magicNumber": "Magic Number",
+  "text.autoconfig.anvilcraft_foods.option.magicNumber.@Tooltip": "一个魔法数字",
+  "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction": "Magic Number Introduction",
+  "text.autoconfig.anvilcraft_foods.option.magicNumberIntroduction.@Tooltip": "魔法数字的介绍信息文本",
+  "text.autoconfig.anvilcraft_foods.title": "Mod Config"
+}
